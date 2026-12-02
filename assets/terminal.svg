@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="376" viewBox="0 0 820 376" role="img" aria-label="Animated terminal: João Victor, DevOps &amp; Cloud Engineer">
+<style>
+text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; font-size: 15px; white-space: pre; }
+.l { animation-duration: 11.88s; animation-iteration-count: infinite; }
+
+@keyframes a0 {
+  0% { transform: translateX(0); opacity: 1; }
+  5.053% { transform: translateX(0); animation-timing-function: steps(6, end); }
+  7.832% { transform: translateX(54.0px); animation-timing-function: step-end; }
+  8.000% { transform: translateX(820px); }
+  100% { transform: translateX(820px); }
+}
+@keyframes p0 { 0%, 3.789% { opacity: 1; } 3.798%, 100% { opacity: 0; } }
+.a0 { animation-name: a0; } .p0 { animation-name: p0; }
+@keyframes a1 { 0%, 11.621% { opacity: 1; } 11.629%, 100% { opacity: 0; } }
+.a1 { animation-name: a1; animation-timing-function: step-end; }
+@keyframes a2 { 0%, 13.137% { opacity: 1; } 13.145%, 100% { opacity: 0; } }
+.a2 { animation-name: a2; animation-timing-function: step-end; }
+@keyframes a3 {
+  0% { transform: translateX(0); opacity: 1; }
+  16.758% { transform: translateX(0); animation-timing-function: steps(29, end); }
+  30.189% { transform: translateX(261.0px); animation-timing-function: step-end; }
+  30.358% { transform: translateX(820px); }
+  100% { transform: translateX(820px); }
+}
+@keyframes p3 { 0%, 15.495% { opacity: 1; } 15.503%, 100% { opacity: 0; } }
+.a3 { animation-name: a3; } .p3 { animation-name: p3; }
+@keyframes a4 { 0%, 33.979% { opacity: 1; } 33.987%, 100% { opacity: 0; } }
+.a4 { animation-name: a4; animation-timing-function: step-end; }
+@keyframes a5 { 0%, 35.495% { opacity: 1; } 35.503%, 100% { opacity: 0; } }
+.a5 { animation-name: a5; animation-timing-function: step-end; }
+@keyframes a6 { 0%, 37.011% { opacity: 1; } 37.019%, 100% { opacity: 0; } }
+.a6 { animation-name: a6; animation-timing-function: step-end; }
+@keyframes a7 {
+  0% { transform: translateX(0); opacity: 1; }
+  40.632% { transform: translateX(0); animation-timing-function: steps(18, end); }
+  48.968% { transform: translateX(162.0px); animation-timing-function: step-end; }
+  49.137% { transform: translateX(820px); }
+  100% { transform: translateX(820px); }
+}
+@keyframes p7 { 0%, 39.368% { opacity: 1; } 39.377%, 100% { opacity: 0; } }
+.a7 { animation-name: a7; } .p7 { animation-name: p7; }
+@keyframes a8 { 0%, 52.758% { opacity: 1; } 52.766%, 100% { opacity: 0; } }
+.a8 { animation-name: a8; animation-timing-function: step-end; }
+@keyframes a9 { 0%, 54.274% { opacity: 1; } 54.282%, 100% { opacity: 0; } }
+.a9 { animation-name: a9; animation-timing-function: step-end; }
+@keyframes a10 { 0%, 57.895% { opacity: 1; } 57.903%, 100% { opacity: 0; } }
+.a10 { animation-name: a10; animation-timing-function: step-end; }
+@keyframes cur { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+@keyframes curshow { 0%, 57.895% { visibility: hidden; } 57.903%, 100% { visibility: visible; } }
+.cursor { animation: cur 1s step-end infinite; }
+.cursorwrap { animation: curshow 11.88s step-end infinite; }
+</style>
+<rect x="0.5" y="0.5" width="819" height="375" rx="10" fill="#0d1117" stroke="#30363d"/>
+<path d="M0.5 36 V10.5 a10 10 0 0 1 10 -10 H809.5 a10 10 0 0 1 10 10 V36 Z" fill="#161b22" stroke="#30363d"/>
+<circle cx="22" cy="18" r="6" fill="#ff5f57"/><circle cx="42" cy="18" r="6" fill="#febc2e"/><circle cx="62" cy="18" r="6" fill="#28c840"/>
+<text x="410.0" y="23" text-anchor="middle" fill="#6e7681" style="font-size:13px">joao@cloud: ~</text>
+<text x="24" y="70" xml:space="preserve"><tspan fill="#ff9900">joao</tspan><tspan fill="#6e7681">@</tspan><tspan fill="#58a6ff">cloud</tspan><tspan fill="#6e7681">:~$ </tspan><tspan fill="#e6edf3">whoami</tspan></text>
+<rect class="l a0" x="150.0" y="55" width="820" height="24" fill="#0d1117"/>
+<rect class="l p0" x="24" y="55" width="128.0" height="24" fill="#0d1117"/>
+<text x="24" y="94" xml:space="preserve"><tspan fill="#8b949e">João Victor · DevOps &amp; Cloud Engineer @ Araújo S.A.</tspan></text>
+<rect class="l a1" x="22" y="79" width="820" height="24" fill="#0d1117"/>
+<text x="24" y="118" xml:space="preserve"><tspan fill="#8b949e">Computer Engineering @ CEFET-MG · AWS Student Builder Campus Leader</tspan></text>
+<rect class="l a2" x="22" y="103" width="820" height="24" fill="#0d1117"/>
+<text x="24" y="154.0" xml:space="preserve"><tspan fill="#ff9900">joao</tspan><tspan fill="#6e7681">@</tspan><tspan fill="#58a6ff">cloud</tspan><tspan fill="#6e7681">:~$ </tspan><tspan fill="#e6edf3">terraform apply -auto-approve</tspan></text>
+<rect class="l a3" x="150.0" y="139.0" width="820" height="24" fill="#0d1117"/>
+<rect class="l p3" x="24" y="139.0" width="128.0" height="24" fill="#0d1117"/>
+<text x="24" y="178.0" xml:space="preserve"><tspan fill="#3fb950">✓ </tspan><tspan fill="#8b949e">aws_rds.legacy_upgrade    </tspan><tspan fill="#ff9900">-$36k/year</tspan><tspan fill="#8b949e"> in cloud spend</tspan></text>
+<rect class="l a4" x="22" y="163.0" width="820" height="24" fill="#0d1117"/>
+<text x="24" y="202.0" xml:space="preserve"><tspan fill="#3fb950">✓ </tspan><tspan fill="#8b949e">azure_pipeline.go_apis    </tspan><tspan fill="#8b949e">deployed → ec2</tspan></text>
+<rect class="l a5" x="22" y="187.0" width="820" height="24" fill="#0d1117"/>
+<text x="24" y="226.0" xml:space="preserve"><tspan fill="#3fb950">Apply complete! </tspan><tspan fill="#8b949e">Resources: 2 changed, 0 destroyed.</tspan></text>
+<rect class="l a6" x="22" y="211.0" width="820" height="24" fill="#0d1117"/>
+<text x="24" y="262.0" xml:space="preserve"><tspan fill="#ff9900">joao</tspan><tspan fill="#6e7681">@</tspan><tspan fill="#58a6ff">cloud</tspan><tspan fill="#6e7681">:~$ </tspan><tspan fill="#e6edf3">kubectl get skills</tspan></text>
+<rect class="l a7" x="150.0" y="247.0" width="820" height="24" fill="#0d1117"/>
+<rect class="l p7" x="24" y="247.0" width="128.0" height="24" fill="#0d1117"/>
+<text x="24" y="286.0" xml:space="preserve"><tspan fill="#6e7681">NAME                                         STATUS</tspan></text>
+<rect class="l a8" x="22" y="271.0" width="820" height="24" fill="#0d1117"/>
+<text x="24" y="310.0" xml:space="preserve"><tspan fill="#e6edf3">go  python  aws  terraform  docker  k8s      </tspan><tspan fill="#3fb950">Running</tspan></text>
+<rect class="l a9" x="22" y="295.0" width="820" height="24" fill="#0d1117"/>
+<text x="24" y="346.0" xml:space="preserve"><tspan fill="#ff9900">joao</tspan><tspan fill="#6e7681">@</tspan><tspan fill="#58a6ff">cloud</tspan><tspan fill="#6e7681">:~$ </tspan></text>
+<rect class="l a10" x="22" y="331.0" width="820" height="24" fill="#0d1117"/>
+<g class="cursorwrap"><rect class="cursor" x="150.0" y="333.0" width="9.0" height="18" fill="#ff9900"/></g>
+</svg>
