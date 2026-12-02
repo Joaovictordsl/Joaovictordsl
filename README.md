@@ -1,45 +1,52 @@
-<h1 align="center">Hi there! <img src="https://emojis.slackmojis.com/emojis/images/1536351075/4594/blob-wave.gif" width="25"/> </h1>
-<h3 align="center">I'm Joao, a passionate DevOps Engineer - Golang developer from Brazil</h3>
-<img align="right" alt="Coding" width="400" src="https://cdn.dribbble.com/users/1708950/screenshots/4188877/media/6b06a38e84212c55eac1ef33dbd3d318.gif">
-
-<p align="left"> 
-  <img src="https://komarev.com/ghpvc/?username=joaovictordsl&label=Profile%20views&color=0e75b6&style=flat" alt="joaovictordsl" /> 
-</p>
-
-- 🔭 I’m currently working on **DevOps projects**
-- 🌱 I’m currently learning **Golang, Bash/Linux, Docker, Terraform, AWS services**
-- 👯 I’m looking to collaborate on **open source and freelance projects**
-- 📫 How to reach me **joaovictordsl00@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-  <a href="https://linkedin.com/in/joaovictordsl00" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="joaovictordsl" height="30" width="40" />
-  </a>
-</p>
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> 
-  <a href="https://golang.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="go" width="40" height="40"/> </a> 
-  <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> 
-  <a href="https://kubernetes.io/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-plain.svg" alt="kubernetes" width="40" height="40"/> </a> 
-  <a href="https://aws.amazon.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> 
-  <a href="https://www.terraform.io/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/terraform/terraform-original-wordmark.svg" alt="terraform" width="40" height="40"/> </a> 
-  <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> 
-  <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> 
-  <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bash/bash-original.svg" alt="bash" width="40" height="40"/> </a>
-  <a href="https://prometheus.io/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/prometheus/prometheus-original.svg" alt="prometheus" width="40" height="40"/> </a>
-</p>
-
-<br/>
-
-<h3 align="center">GitHub Activity</h3>
+<h1 align="center">Hi, I'm João 👋</h1>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=joaovictordsl&theme=nord&area=true" width="100%" />
+  <b>DevOps Engineer · Go developer · Brazil 🇧🇷</b><br/>
+  I like building infrastructure, CLIs and backend services and figuring out how things work under the hood.
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/github/commit-activity/m/joaovictordsl?style=for-the-badge&color=0e75b6&label=COMMITS" />
-  <img src="https://img.shields.io/github/last-commit/joaovictordsl/joaovictordsl?style=for-the-badge&color=0e75b6&label=LAST%20UPDATE" />
+  <a href="https://linkedin.com/in/joaovictordsl00"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://portfolio-omega-one-4yfkkz5r4h.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+  <a href="mailto:joaovictordsl00@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+</p>
+
+---
+
+### 🚀 About me
+
+- 🔧 Working on **DevOps** and **backend** projects, mostly in **Go**
+- 🌱 Currently deepening my knowledge of **Kubernetes, Terraform and AWS**
+- 🤝 Open to collaborating on **open source** and **freelance** projects
+
+### 🛠️ Tech stack
+
+<p>
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Bash"/>
+  <br/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes"/>
+  <img src="https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white" alt="Terraform"/>
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS"/>
+  <img src="https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white" alt="Prometheus"/>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+</p>
+
+### 📌 Featured projects
+
+| Project | What it is | Stack |
+|---|---|---|
+| [**aws-time-machine**](https://github.com/Joaovictordsl/aws-time-machine) | CLI that creates and destroys AWS instances on a schedule | Terraform · AWS |
+| [**axolotl-shell**](https://github.com/Joaovictordsl/axolotl-shell) | My own take on a container runtime, built from scratch | Go · Linux |
+| [**nexo**](https://github.com/Joaovictordsl/nexo) | Personal hub for academic planning and career tracking | Go |
+| [**FDE**](https://github.com/Joaovictordsl/FDE) | Forward Deployed Engineer studies and projects | Go |
+| [**ProjetoFinal-BancoDeDados**](https://github.com/Joaovictordsl/ProjetoFinal-BancoDeDados) | Library management system with triggers and reports | Go · PostgreSQL · Docker |
+| [**mips-processor-verilog**](https://github.com/Joaovictordsl/mips-processor-verilog) | MIPS processor implemented in hardware description | Verilog |
+
+<p align="right">
+  <img src="https://komarev.com/ghpvc/?username=joaovictordsl&label=Profile%20views&color=0e75b6&style=flat" alt="profile views"/>
 </p>
